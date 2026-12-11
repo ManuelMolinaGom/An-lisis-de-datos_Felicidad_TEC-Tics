@@ -1,0 +1,299 @@
+MARCO TEÓRICO
+Análisis estadístico de los resultados de un test de felicidad de 29 ítems
+ITESS · TICS · TI701 - TINV1 · Grupo C3
+Archivo de datos: 2026_ITESS_TICS_TI701-TINV1_resultados de ite.xlsx
+Documento complementario: informe_felicidad.html (cálculos y gráficas)
+
+====================================================================
+1. PLANTEAMIENTO
+====================================================================
+
+El estudio analiza la respuesta de 24 estudiantes de la carrera de TICS a un
+instrumento de 29 ítems que mide felicidad autorreportada. Cada ítem se
+responde en una escala ordinal de 0 a 6. Además del test, el archivo concentra
+cuatro variables de contexto: género, edad, promedio general y dos condiciones
+socioacadémicas (trabajar y recibir beca).
+
+El objetivo es describir el nivel de felicidad del grupo, estimar su
+variabilidad, medir la asociación entre la felicidad y las variables de
+contexto, y valorar la calidad psicométrica del instrumento. Para ello se
+emplean estadística descriptiva, análisis de covarianza y correlación,
+coeficientes de consistencia interna y pruebas de comparación de grupos.
+
+====================================================================
+2. FELICIDAD Y BIENESTAR SUBJETIVO
+====================================================================
+
+La felicidad se entiende aquí como el componente evaluativo del bienestar
+subjetivo: el juicio que la persona hace sobre la calidad de su propia vida.
+Ese juicio combina una dimensión cognitiva (satisfacción con la vida) y una
+dimensión afectiva (presencia de afecto positivo y ausencia de afecto
+negativo). No es un rasgo fijo: se modifica con las circunstancias, la salud,
+las relaciones sociales y la actividad cotidiana, y por eso se mide con
+instrumentos de autorreporte y se interpreta en términos de tendencia grupal,
+no de diagnóstico individual.
+
+El instrumento aplicado sigue el formato de los cuestionarios de felicidad de
+29 ítems derivados del Oxford Happiness Questionnaire: enunciados en primera
+persona, respuesta graduada y una puntuación total que se obtiene promediando
+los ítems. En este estudio la escala va de 0 a 6, de modo que la puntuación
+media por ítem se ubica en el mismo rango y permite una lectura directa del
+nivel del grupo.
+
+Interpretación de la puntuación media (0-6):
+
+  0.0 - 1.9   Nivel muy bajo: predominio de insatisfacción.
+  2.0 - 2.9   Nivel bajo.
+  3.0 - 3.9   Nivel medio o intermedio.
+  4.0 - 4.9   Nivel medio alto.
+  5.0 - 6.0   Nivel alto.
+
+Estos cortes son descriptivos. Cuando la muestra es pequeña conviene
+acompañarlos con la distribución observada (cuartiles o terciles), porque un
+corte teórico fijo puede ocultar que el grupo completo se concentra en una
+franja estrecha.
+
+La suma de los 29 ítems produce un total entre 0 y 174 puntos. Para comparar
+entre instrumentos y personas con ítems omitidos se usa la media de los ítems
+respondidos, y el porcentaje de la escala se calcula como media/6 x 100. El
+análisis de este estudio trabaja con la media y con ese porcentaje, porque
+tolera respuestas faltantes sin inflar ni reducir artificialmente el total.
+
+====================================================================
+3. ESTADÍSTICA DESCRIPTIVA
+====================================================================
+
+3.1 Medidas de tendencia central
+- Media aritmética: suma de los valores dividida entre el número de casos.
+  Es la base de la varianza, la covarianza y la regresión, pero es sensible a
+  valores extremos.
+- Mediana: valor que divide la muestra ordenada en dos mitades. Robusta a los
+  extremos; si media y mediana difieren mucho, la distribución es asimétrica.
+- Moda: valor más frecuente. Con escalas de 0 a 6 y 24 casos aporta poca
+  información, por eso se reporta solo como referencia.
+
+3.2 Medidas de dispersión
+- Varianza muestral: promedio de las desviaciones al cuadrado respecto de la
+  media, con divisor n-1 para corregir el sesgo de la muestra.
+      s^2 = Σ(xi - x̄)^2 / (n - 1)
+- Desviación estándar: raíz cuadrada de la varianza; regresa a las unidades
+  originales del test. Es la medida principal de dispersión del informe.
+- Coeficiente de variación: CV = s / x̄ x 100. Permite comparar la
+  variabilidad de variables con escalas distintas (por ejemplo, felicidad en
+  escala 0-6 frente a promedio en escala 0-100).
+- Rango, mínimo, máximo y rango intercuartílico (Q3 - Q1): describen la
+  extensión de los datos y la zona donde se concentra el 50% central.
+
+3.3 Medidas de forma
+- Asimetría: indica si la cola de la distribución se alarga hacia la derecha
+  (positiva) o hacia la izquierda (negativa). Valores entre -1 y 1 se
+  consideran cercanos a la simetría.
+- Curtosis: mide el peso de las colas frente a una distribución normal.
+  Valores positivos indican colas pesadas; negativos, distribuciones planas.
+
+3.4 Error estándar e intervalo de confianza
+El error estándar de la media es SE = s / √n. El intervalo de confianza al
+95% se obtiene con x̄ ± t(0.975, n-1) · SE. Con 24 casos el intervalo es
+amplio, y esa amplitud es información relevante: expresa la precisión real de
+la estimación, no un defecto del cálculo.
+
+====================================================================
+4. COVARIANZA Y CORRELACIÓN
+====================================================================
+
+4.1 Covarianza
+La covarianza mide si dos variables se mueven en el mismo sentido. Se calcula
+con el producto de las desviaciones de cada par respecto de sus medias:
+
+      Cov(x, y) = Σ(xi - x̄)(yi - ȳ) / (n - 1)
+
+Si es positiva, cuando una variable crece la otra tiende a crecer; si es
+negativa, tienden a moverse en sentidos opuestos; si es cercana a cero, no hay
+patrón lineal conjunto. Su magnitud depende de las unidades (felicidad en
+puntos de 0 a 6, promedio en puntos de 0 a 100), por lo que no sirve para
+comparar asociaciones entre pares distintos.
+
+4.2 Coeficiente de correlación de Pearson
+Al dividir la covarianza entre el producto de las desviaciones estándar se
+obtiene un índice adimensional entre -1 y 1:
+
+      r = Cov(x, y) / (sx · sy)
+
+La interpretación habitual: |r| < 0.30 débil, 0.30-0.50 moderada, 0.50-0.70
+alta y > 0.70 muy alta. El signo indica la dirección. r^2 (coeficiente de
+determinación) señala la proporción de varianza compartida; por ejemplo,
+r = 0.20 implica r^2 = 0.04, es decir, 4% de varianza común y 96% explicado
+por otros factores. Reportar r^2 evita sobrevalorar correlaciones pequeñas.
+
+4.3 Correlación de Spearman
+Es la correlación de Pearson aplicada a los rangos. Se usa cuando las
+variables son ordinales, cuando hay valores extremos o cuando la relación no
+es lineal. Si Pearson y Spearman difieren mucho, conviene desconfiar del
+supuesto de linealidad.
+
+4.4 Significancia y causalidad
+El valor p indica la probabilidad de observar una correlación tan grande como
+la obtenida si en la población no existiera asociación. Con n = 24, para
+alcanzar p < .05 se necesita |r| aproximado de 0.41 o más; una r de 0.20 puede
+ser real pero estadísticamente indistinguible del azar en esta muestra.
+Correlación no implica causalidad: una tercera variable (organización del
+tiempo, carga académica, apoyo familiar) puede explicar ambos fenómenos.
+
+4.5 Matriz de covarianzas y de correlaciones
+Cuando se analizan varias variables a la vez se construyen matrices simétricas:
+la diagonal de la matriz de covarianzas contiene las varianzas y la diagonal de
+la matriz de correlaciones contiene unos. La representación gráfica habitual es
+el mapa de calor, que permite detectar de un vistazo los pares con asociación
+fuerte y los que son independientes.
+
+====================================================================
+5. FIABILIDAD DEL INSTRUMENTO
+====================================================================
+
+El alfa de Cronbach estima la consistencia interna: hasta qué punto los 29
+ítems miden el mismo constructo.
+
+      α = [k / (k - 1)] · [1 - Σs^2i / s^2total]
+
+donde k es el número de ítems, s^2i la varianza de cada ítem y s^2total la
+varianza de la suma. Se interpreta así: α < 0.70 insuficiente, 0.70-0.80
+aceptable, 0.80-0.90 bueno y > 0.90 excelente (aunque valores muy altos pueden
+indicar ítems redundantes).
+
+El análisis ítem-total complementa al alfa: la correlación corregida de cada
+ítem con el resto de la escala detecta ítems que no discriminan (r < 0.20) y
+la columna "alfa si se elimina el ítem" muestra si algún reactivo perjudica la
+consistencia.
+
+====================================================================
+6. PRUEBAS DE HIPÓTESIS EMPLEADAS
+====================================================================
+
+- Shapiro-Wilk: contrasta normalidad. Con n = 24 es la prueba recomendada;
+  p > .05 permite suponer normalidad.
+- Levene: contrasta igualdad de varianzas entre grupos.
+- t de Student para muestras independientes (variante de Welch, que no exige
+  varianzas iguales): compara las medias de dos grupos.
+- U de Mann-Whitney: alternativa no paramétrica cuando no se cumple
+  normalidad; compara distribuciones a partir de rangos.
+- d de Cohen: tamaño del efecto de la diferencia de medias; 0.2 pequeño,
+  0.5 moderado y 0.8 grande.
+- Regresión lineal simple: y = a + b·x, estimada por mínimos cuadrados
+  ordinarios. La pendiente b indica cuánto cambia y por cada unidad de x, y
+  R^2 cuantifica la proporción de varianza explicada. Es la versión
+  direccional de la correlación y permite trazar la recta de ajuste sobre el
+  diagrama de dispersión.
+
+Con muestras pequeñas conviene reportar siempre el tamaño del efecto y el
+intervalo de confianza, no solo el valor p, porque un resultado no
+significativo puede deberse a falta de potencia estadística.
+
+====================================================================
+7. HERRAMIENTAS DE CÁLCULO
+====================================================================
+
+7.1 Python
+El análisis se programó en Python 3.13 con estas bibliotecas:
+
+- pandas: lectura del archivo de Excel, limpieza, normalización de categorías
+  (por ejemplo "Masculine" y "Maculino" a "Masculino"), tratamiento de valores
+  faltantes y construcción de la tabla de casos.
+- numpy: arreglos numéricos, medias, varianzas, desviaciones y operaciones
+  matriciales para las matrices de covarianza y correlación.
+- scipy.stats: Shapiro-Wilk, Levene, t de Welch, Mann-Whitney, Pearson,
+  Spearman y regresión lineal (linregress).
+- statistics: media, mediana y desviación estándar cuando se requieren
+  cálculos puntuales sin dependencias externas.
+- json: exportación de los resultados para que el informe HTML los consuma.
+- matplotlib: generación de gráficas de respaldo en imagen (opcional; las
+  gráficas del informe se dibujan directamente en SVG).
+
+El flujo es reproducible: analisis.py lee el Excel, limpia, calcula y escribe
+resultados.json; generar_informe.py toma ese archivo y produce el HTML. Si los
+datos cambian, basta con volver a ejecutar ambos scripts.
+
+7.2 HTML, CSS, JavaScript y SVG
+El informe se construye como un documento HTML5 autocontenido:
+
+- HTML aporta la estructura semántica (secciones, tablas, encabezados) y la
+  accesibilidad básica.
+- CSS define la presentación, la retícula responsive y los estilos de
+  impresión.
+- JavaScript calcula cuartiles, escalas y posiciones, y genera las gráficas
+  como elementos SVG dentro del documento.
+- SVG permite gráficas vectoriales nítidas a cualquier tamaño, con textos
+  seleccionables y sin dependencias de red.
+
+Ventaja del enfoque: el archivo funciona sin internet, se abre en cualquier
+navegador y las cifras quedan vinculadas a los datos calculados, de modo que no
+hay que copiar números a mano.
+
+====================================================================
+8. GRÁFICAS Y SU FUNCIÓN
+====================================================================
+
+- Histograma: distribución de la puntuación de felicidad por intervalos.
+  Muestra forma, centro y dispersión; se acompaña de la media y de la curva
+  normal teórica como referencia.
+- Diagrama de caja y bigotes: compara la distribución por género. La caja
+  abarca Q1-Q3, la línea central es la mediana y los bigotes llegan a los
+  valores no atípicos.
+- Diagrama de dispersión con recta de ajuste: representa la relación entre dos
+  variables numéricas y hace visible si la tendencia es lineal, débil o nula.
+- Barras ordenadas: comparan las medias de los 29 ítems y permiten identificar
+  los reactivos con mayor y menor acuerdo.
+- Mapa de calor: representa matrices de covarianza y correlación; el color
+  codifica la magnitud y el signo.
+- Dona o pastel: composición por niveles (bajo, medio, alto). Se usa solo para
+  tres categorías, donde la lectura de proporciones es inmediata.
+- Barras agrupadas: comparación de medias entre condiciones (trabaja/no
+  trabaja, beca/sin beca), con el tamaño de cada grupo anotado.
+
+Regla de elección: la gráfica depende del tipo de variable. Una variable
+numérica se describe con histograma o caja; dos numéricas, con dispersión; una
+numérica y una categórica, con cajas o barras por grupo; dos categóricas, con
+barras agrupadas; una matriz, con mapa de calor.
+
+====================================================================
+9. LIMITACIONES METODOLÓGICAS
+====================================================================
+
+- Muestra pequeña (n = 24) y de un solo grupo académico: los resultados
+  describen a ese grupo y no se generalizan a la población estudiantil.
+- Muestreo no probabilístico: no hay selección aleatoria verificable.
+- El autorreporte puede sesgarse por deseabilidad social.
+- El promedio general de un caso está registrado en otra escala (4.07) y se
+  trató como valor perdido; un caso tiene un ítem sin respuesta y se usó la
+  media de los ítems disponibles.
+- Un único corte transversal impide hablar de evolución o de causalidad.
+- El instrumento es ordinal; se aplican técnicas paramétricas porque la
+  puntuación total se distribuye de forma compatible con la normalidad, y se
+  contrasta con pruebas no paramétricas cuando corresponde.
+
+====================================================================
+REFERENCIAS
+====================================================================
+
+Matplotlib Development Team. (2026). Matplotlib documentation.
+    https://matplotlib.org/stable/
+
+MDN Web Docs. (2026). HTML: HyperText Markup Language.
+    https://developer.mozilla.org/es/docs/Web/HTML
+
+NumPy Developers. (2026). NumPy reference.
+    https://numpy.org/doc/stable/reference/
+
+pandas development team. (2026). pandas documentation.
+    https://pandas.pydata.org/docs/
+
+Python Software Foundation. (2026). statistics — Mathematical statistics
+    functions. https://docs.python.org/3/library/statistics.html
+
+Python Software Foundation. (2026). The Python Tutorial.
+    https://docs.python.org/3/tutorial/
+
+SciPy Developers. (2026). SciPy reference guide.
+    https://docs.scipy.org/doc/scipy/reference/
+
+W3C. (2023). Scalable Vector Graphics (SVG) 2.
+    https://www.w3.org/TR/SVG2/
